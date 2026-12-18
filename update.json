@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.1",
+  "versionCode": 8,
+  "versionName": "1.5.0",
   "apkUrl": "https://hudsoncaitlin405-ops.github.io/lynk-daily-assistant-updates/LynkDailyAssistant.apk",
   "apkFallbackUrl": "https://cdn.jsdelivr.net/gh/hudsoncaitlin405-ops/lynk-daily-assistant-updates@main/LynkDailyAssistant.apk",
-  "sha256": "6fc5a4e0be55729173c4ff03c2a6c32f7620abcabb2648f903f8858da0b020dd",
-  "changelog": "1. 顶部为系统状态栏预留安全区，不再重叠。2. 显示领克账号标识与 APP 版本号。3. 浅色精致磨砂玻璃界面：柔光背景、半透明卡片、细腻圆角。4. 更新优先走 GitHub Pages 与 jsDelivr 多线路，无需 VPN；缩短单线路超时并自动取最高版本。5. 保留完整积分资产同步与并行刷新。"
+  "sha256": "6cb06ef6174ecc37a853455d9b2dfc178f989717a906b6d2b6827499693858de",
+  "changelog": "同步显著加速：1. 先并行读取积分、成长值、签到与连续天数，核心数据完成即显示；2. 签到里程碑与账号资料随后在后台补齐；3. 同步期间界面每300毫秒刷新一次并显示耗时；4. 单接口超时降低，账号资料获取后缓存复用。"
 }
