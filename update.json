@@ -1,8 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "1.5.0",
-  "apkUrl": "https://hudsoncaitlin405-ops.github.io/lynk-daily-assistant-updates/LynkDailyAssistant.apk",
+  "versionCode": 9,
+  "versionName": "1.6.0",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/hudsoncaitlin405-ops/lynk-daily-assistant-updates/main/LynkDailyAssistant.apk",
   "apkFallbackUrl": "https://cdn.jsdelivr.net/gh/hudsoncaitlin405-ops/lynk-daily-assistant-updates@main/LynkDailyAssistant.apk",
-  "sha256": "6cb06ef6174ecc37a853455d9b2dfc178f989717a906b6d2b6827499693858de",
-  "changelog": "同步显著加速：1. 先并行读取积分、成长值、签到与连续天数，核心数据完成即显示；2. 签到里程碑与账号资料随后在后台补齐；3. 同步期间界面每300毫秒刷新一次并显示耗时；4. 单接口超时降低，账号资料获取后缓存复用。"
+  "apkFallback2Url": "https://hudsoncaitlin405-ops.github.io/lynk-daily-assistant-updates/LynkDailyAssistant.apk",
+  "sha256": "1951920a2aa3ed347759024967b3d746dde20ed8c0877d9684383befdbbc99b3",
+  "changelog": "1. 新增无需 VPN 的 gh-proxy GitHub Raw 主线路，国内网络可直接检查并下载更新。2. 更新时同时显示当前版本、最新版本、更新状态和实际命中的镜像域名。3. 保留 GitHub Raw、GitHub Pages、jsDelivr 多节点与 GitHub Release 自动回退。4. 同步与磨砂玻璃 UI 保持 1.5.0 的优化。"
 }
