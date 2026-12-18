@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "1.6.0",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/hudsoncaitlin405-ops/lynk-daily-assistant-updates/main/LynkDailyAssistant.apk",
-  "apkFallbackUrl": "https://cdn.jsdelivr.net/gh/hudsoncaitlin405-ops/lynk-daily-assistant-updates@main/LynkDailyAssistant.apk",
-  "apkFallback2Url": "https://hudsoncaitlin405-ops.github.io/lynk-daily-assistant-updates/LynkDailyAssistant.apk",
-  "sha256": "1951920a2aa3ed347759024967b3d746dde20ed8c0877d9684383befdbbc99b3",
-  "changelog": "1. 新增无需 VPN 的 gh-proxy GitHub Raw 主线路，国内网络可直接检查并下载更新。2. 更新时同时显示当前版本、最新版本、更新状态和实际命中的镜像域名。3. 保留 GitHub Raw、GitHub Pages、jsDelivr 多节点与 GitHub Release 自动回退。4. 同步与磨砂玻璃 UI 保持 1.5.0 的优化。"
+  "versionCode": 10,
+  "versionName": "1.6.1",
+  "apkUrl": "https://gh-proxy.com/https://github.com/hudsoncaitlin405-ops/lynk-daily-assistant-updates/releases/latest/download/LynkDailyAssistant.apk",
+  "apkFallbackUrl": "https://hudsoncaitlin405-ops.github.io/lynk-daily-assistant-updates/LynkDailyAssistant.apk",
+  "apkFallback2Url": "https://cdn.jsdelivr.net/gh/hudsoncaitlin405-ops/lynk-daily-assistant-updates@main/LynkDailyAssistant.apk",
+  "sha256": "369dd9a26705ab16ff94da01ca5446b4827f3eaf89723e8ebbdf165e628fb78a",
+  "changelog": "1. 更新主线路改为 gh-proxy.com 转发 GitHub Release 的 latest 地址，避免分支长缓存；国内网络关闭 VPN 可直接检查更新。2. 自动读取多线路最高版本，界面持续显示当前版本、最新版本、是否可更新及命中的镜像。3. 保留 GitHub Release、GitHub Raw、GitHub Pages、jsDelivr 多个回退线路。4. 其余功能与 1.6.0 相同。"
 }
