@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "1.7.0",
+  "versionCode": 12,
+  "versionName": "1.8.0",
   "apkUrl": "https://gh-proxy.com/https://github.com/hudsoncaitlin405-ops/lynk-daily-assistant-updates/releases/latest/download/LynkDailyAssistant.apk",
   "apkFallbackUrl": "https://hudsoncaitlin405-ops.github.io/lynk-daily-assistant-updates/LynkDailyAssistant.apk",
   "apkFallback2Url": "https://cdn.jsdelivr.net/gh/hudsoncaitlin405-ops/lynk-daily-assistant-updates@main/LynkDailyAssistant.apk",
-  "sha256": "7e4f3f6ac3bac8929f6cb772b9deef73cda7fa1488b4525fdb543338fc347861",
-  "changelog": "V1.7 稳定性升级：1. 新增免下线会话导入入口，可复用官方 App 原会话而不创建新设备。2. 任务健康中心：登录、任务、精确闹钟、电池、通知与自动重试状态。3. 失败后15分钟与30分钟自动重试。4. 按小米、华为、OPPO、vivo、三星等品牌显示保活指南。5. 脱敏诊断分享与一键清空历史。6. 继续使用免 VPN 的 gh-proxy Release latest 主更新线路。"
+  "sha256": "bfc8491d4f60e84116139bf1728c947fe7e5e711f5e499b332fccdab9247685a",
+  "changelog": "V1.8 社区本地版：1. 新增 Android 桌面小组件，显示积分、连续签到、状态并支持一键同步。2. 新增签到月历与积分账本：成功/异常标记、每月积分增长、最高连续签到。3. 新增今日战报图片，可一键分享到微信或保存。4. 保留免 VPN 更新、任务健康中心、自动重试、品牌保活、脱敏诊断、免下线会话导入与完整积分同步。"
 }
