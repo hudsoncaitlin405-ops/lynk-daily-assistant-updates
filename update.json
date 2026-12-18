@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.0",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/hudsoncaitlin405-ops/lynk-daily-assistant-updates@main/LynkDailyAssistant.apk",
-  "apkFallbackUrl": "https://github.com/hudsoncaitlin405-ops/lynk-daily-assistant-updates/releases/latest/download/LynkDailyAssistant.apk",
-  "sha256": "ebf6d0f03237fead6e1d8b4faea8eaf11a7ca3ff55d3e7e5f6cc8151bc996d37",
-  "changelog": "1. 浅色高级磨砂玻璃视觉：柔和彩色光晕、半透明玻璃卡片、圆润但更克制的排版。2. 顶部适配系统状态栏安全区，不再与状态栏重叠。3. 显示领克账号标识和当前 APP 版本号。4. 更新器改为 jsDelivr 多线路国内 CDN，无需 VPN 检查更新；APK 仍校验 SHA-256 与签名证书。5. 保留完整积分资产同步与并行刷新。"
+  "versionCode": 7,
+  "versionName": "1.4.1",
+  "apkUrl": "https://hudsoncaitlin405-ops.github.io/lynk-daily-assistant-updates/LynkDailyAssistant.apk",
+  "apkFallbackUrl": "https://cdn.jsdelivr.net/gh/hudsoncaitlin405-ops/lynk-daily-assistant-updates@main/LynkDailyAssistant.apk",
+  "sha256": "6fc5a4e0be55729173c4ff03c2a6c32f7620abcabb2648f903f8858da0b020dd",
+  "changelog": "1. 顶部为系统状态栏预留安全区，不再重叠。2. 显示领克账号标识与 APP 版本号。3. 浅色精致磨砂玻璃界面：柔光背景、半透明卡片、细腻圆角。4. 更新优先走 GitHub Pages 与 jsDelivr 多线路，无需 VPN；缩短单线路超时并自动取最高版本。5. 保留完整积分资产同步与并行刷新。"
 }
