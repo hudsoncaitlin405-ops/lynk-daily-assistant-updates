@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "1.6.1",
+  "versionCode": 11,
+  "versionName": "1.7.0",
   "apkUrl": "https://gh-proxy.com/https://github.com/hudsoncaitlin405-ops/lynk-daily-assistant-updates/releases/latest/download/LynkDailyAssistant.apk",
   "apkFallbackUrl": "https://hudsoncaitlin405-ops.github.io/lynk-daily-assistant-updates/LynkDailyAssistant.apk",
   "apkFallback2Url": "https://cdn.jsdelivr.net/gh/hudsoncaitlin405-ops/lynk-daily-assistant-updates@main/LynkDailyAssistant.apk",
-  "sha256": "369dd9a26705ab16ff94da01ca5446b4827f3eaf89723e8ebbdf165e628fb78a",
-  "changelog": "1. 更新主线路改为 gh-proxy.com 转发 GitHub Release 的 latest 地址，避免分支长缓存；国内网络关闭 VPN 可直接检查更新。2. 自动读取多线路最高版本，界面持续显示当前版本、最新版本、是否可更新及命中的镜像。3. 保留 GitHub Release、GitHub Raw、GitHub Pages、jsDelivr 多个回退线路。4. 其余功能与 1.6.0 相同。"
+  "sha256": "7e4f3f6ac3bac8929f6cb772b9deef73cda7fa1488b4525fdb543338fc347861",
+  "changelog": "V1.7 稳定性升级：1. 新增免下线会话导入入口，可复用官方 App 原会话而不创建新设备。2. 任务健康中心：登录、任务、精确闹钟、电池、通知与自动重试状态。3. 失败后15分钟与30分钟自动重试。4. 按小米、华为、OPPO、vivo、三星等品牌显示保活指南。5. 脱敏诊断分享与一键清空历史。6. 继续使用免 VPN 的 gh-proxy Release latest 主更新线路。"
 }
